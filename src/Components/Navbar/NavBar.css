@@ -1,0 +1,96 @@
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 1rem 0;
+    box-shadow: 0 1px 3px -2px black;
+    background-color: #fff;
+    position: sticky;
+    top: 0;
+    right: 0;
+    z-index: 999;
+}
+
+.nav-logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-logo p{
+    color: #171717;
+    font-size: 2.1rem;
+    font-weight: 600;
+}
+
+.nav-menu{
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+    color: #626262;
+    font-size: 1rem;
+    font-weight: 500;
+    list-style: none;
+}
+
+.nav-menu li{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 3px;
+    cursor: pointer;
+    position: relative;
+}
+
+.nav-menu li:hover::after,
+.nav-menu li.active::after{
+    content: '';
+    width: 65%;
+    height: 3px;
+    background-color: #ff4141;
+    position: absolute;
+    border-radius: 10px;
+    bottom: -15px;
+}
+
+.nav-login-cart{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2.5rem;
+
+}
+
+.nav-login-cart button{
+    padding: 10px 35px;
+    background-color: #fff;
+    border-radius: 75px;
+    border: 1px solid #7a7a7a;
+    outline: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer
+}
+
+.nav-login-cart button:active{
+    background-color: #f3f3f3;
+}
+
+.nav-login-cart img{
+    width: 30px;
+    height: 30px;
+}
+
+.nav-cart-count{
+    width: 20px;
+    height: 20px;
+    line-height: 20px;
+    background-color: #ff4141;
+    color: #fff;
+    border-radius: 11px;
+    text-align: center;
+    font-size: 14px;
+    margin-top: -30px;
+    margin-left: -50px;
+}

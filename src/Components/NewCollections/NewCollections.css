@@ -1,0 +1,36 @@
+.new-collections{
+    padding: 80px 120px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.new-collections h1{
+    color: #171717;
+    font-size: 2.5rem;
+    font-weight: 500;
+    text-align: center;
+    position: relative;
+}
+
+.new-collections h1::after {
+    content: ""; /* REQUIRED – without this, the pseudo-element won't render */
+    width: 15%;
+    height: 5px;
+    background-color: #171717;
+    border-radius: 5px;
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+     /* Or 50% with transform for centering */
+}
+
+
+.new-collections-items{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    flex-wrap: wrap;
+
+}

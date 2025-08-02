@@ -1,0 +1,73 @@
+.hero-section{
+    height: 90vh;
+    background: linear-gradient(180deg, #fde1ff, #e1ffea22 60%);
+    display: flex;
+    align-items: center;
+    padding: 0 130px;
+}
+
+.hero-left{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.hero-left h4{
+    font-size: 1rem;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.hand-icon{
+    display: flex;
+    align-items: center;
+}
+
+.hero-left span{
+    font-size: 3.5rem;
+    font-weight: 500;
+    color: #171717;
+}
+
+.hero-left p{
+   font-size: 3.5rem;
+    font-weight: 500; 
+    line-height: 65px;
+    color: #171717;
+}
+
+.hero-left img{
+    width: 100%;
+    max-width: 60px;
+    height: auto;
+}
+
+.hero-left button{
+    display: flex;
+    gap: 15px;
+    background-color: #ff4141;
+    color: white;
+    font-size: 0.9rem;
+    font-weight: 500;
+    padding: 12px 35px;
+    border: none;
+    border-radius: 75px;
+    cursor: pointer;
+    margin-top: 30px;
+}
+
+.hero-right{
+    flex : 1;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+   
+}
+
+.hero-right img {
+  width: 100%;
+  max-width: 400px; /* ⬅️ Decrease this value to shrink the image */
+  height: auto;
+}
